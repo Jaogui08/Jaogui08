@@ -26,7 +26,7 @@ Atualmente, busco oportunidades e desafios como Desenvolvedor Full Stack, com o 
 
 <h3 align="left">Social Medias</h3>
 <div>
-  <a href="mailto:salesfabriciojg@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="mailto:joao.g.sales18@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.instagram.com/jg.saless_/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
   <a href="https://www.tiktok.com/@jao_.gui" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" target="_blank"></a>
   <a href="https://open.spotify.com/user/31vuk7ukyk5uslzcac42lzpclfmm?si=7849d701339a4b55" target="_blank"><img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white" target="_blank"></a>
